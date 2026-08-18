@@ -1,0 +1,70 @@
+Запрос пользователя при переходе на экран магазинов партнеров:
+
+GET /api/v1/partner-stores?latitude=47.216284&longitude=39.634716 HTTP/1.1
+Host: api.petrushka.green
+Authorization: Bearer <user_token>
+Accept: application/json
+Content-Type: application/json
+
+Ответ:
+
+{
+  "status": "success",
+  "data": {
+    "stores": [
+      {
+        "id": "store_metro_01",
+        "name": "METRO",
+        "logo_url": "https://cdn.petrushka.green/logos/metro.png",
+        "external_url": "https://metro-cc.ru",
+        "is_active": true,
+        "delivery_info": {
+          "type": "scheduled",
+          "title": "Ближайшая доставка",
+          "subtitle": "сегодня 21:00–23:00"
+        }
+      },
+      {
+        "id": "store_auchan_01",
+        "name": "Ашан",
+        "logo_url": "https://cdn.petrushka.green/logos/auchan.png",
+        "external_url": "https://auchan.ru",
+        "is_active": true,
+        "delivery_info": {
+          "type": "scheduled",
+          "title": "Ближайшая доставка",
+          "subtitle": "сегодня 18:00–20:00"
+        }
+      },
+      {
+        "id": "store_vkusvill_01",
+        "name": "ВкусВилл",
+        "logo_url": "https://cdn.petrushka.green/logos/vkusvill.png",
+        "external_url": "https://vkusvill.ru",
+        "is_active": true,
+        "delivery_info": {
+          "type": "express",
+          "title": "Быстрая доставка",
+          "subtitle": "от 20 до 60 минут"
+        }
+      },
+      {
+        "id": "store_viktoria_01",
+        "name": "ВИКТОРИЯ",
+        "logo_url": "https://cdn.petrushka.green/logos/viktoria.png",
+        "external_url": "https://victoria-group.ru",
+        "is_active": true,
+        "delivery_info": {
+          "type": "scheduled",
+          "title": "Ближайшая доставка",
+          "subtitle": "сегодня 17:00–19:00"
+        }
+      }
+    ],
+    "pagination": {
+      "total": 4,
+      "limit": 20,
+      "offset": 0
+    }
+  }
+}
